@@ -1,10 +1,30 @@
-- 👋 Hi, I’m @arpitbhullar97
-- 👀 I’m interested in full stack development. 
-- 🌱 I’m currently learning Mobile Computing
-- 💞️ I’m looking to collaborate on Web development projects, Web 3.0 
-- 📫 Reach me at arpitbhullar@gmail.com
+# Hi, I'm Arpit Bhullar 👋
 
-<!---
-arpitbhullar97/arpitbhullar97 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Software Developer | Machine Learning | Mobile & Full-Stack Development
+
+I'm a developer interested in building practical software products, intelligent applications, and scalable systems.
+
+I enjoy working across the software development lifecycle, from designing applications and building APIs to developing machine learning models and creating intuitive user experiences.
+
+### Technical Skills
+
+- **Languages:** Python, JavaScript, TypeScript
+- **Machine Learning:** Model Development, Data Processing, Model Evaluation
+- **Development:** Full-Stack Development, REST APIs, Mobile Applications
+- **Tools:** Git, GitHub, Docker, SQL
+
+### Featured Projects
+
+Coming soon — currently developing projects focused on software engineering, mobile development, and machine learning.
+
+### What I'm Working On
+
+- Building production-style software applications.
+- Exploring practical machine learning applications.
+- Developing modern mobile and web experiences.
+- Improving software architecture and engineering practices.
+
+### Connect
+
+- GitHub: [@arpitbhullar97](https://github.com/arpitbhullar97)
+- Email: arpitbhullar@gmail.com
