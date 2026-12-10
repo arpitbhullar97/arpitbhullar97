@@ -13,16 +13,23 @@ I enjoy working across the software development lifecycle, from designing applic
 - **Development:** Full-Stack Development, REST APIs, Mobile Applications
 - **Tools:** Git, GitHub, Docker, SQL
 
-### Featured Projects
+## 🚀 Featured Projects
 
-Coming soon — currently developing projects focused on software engineering, mobile development, and machine learning.
+### 🏦 Financial Fraud Detection Pipeline
+An end-to-end machine learning pipeline using Random Forest and XGBoost to identify fraudulent transactions, with an interactive Tableau dashboard.
 
-### What I'm Working On
+[Repository](https://github.com/arpitbhullar97/fraud-detection-pipeline)
 
-- Building production-style software applications.
-- Exploring practical machine learning applications.
-- Developing modern mobile and web experiences.
-- Improving software architecture and engineering practices.
+### 🪐 Planet Panic
+A browser-based multiplayer game featuring real-time player interactions and client-server architecture.
+
+[Repository](https://github.com/arpitbhullar97/planet-panic)
+
+## 🎯 Current Focus
+- Building scalable full-stack applications.
+- Developing practical machine learning systems.
+- Exploring mobile application architecture.
+- Improving testing, deployment and software engineering practices.
 
 ### Connect
 
